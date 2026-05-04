@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scenario-Based Mock Interviewer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</head>
+<body class="dark-mode"> <div class="app-container">
+        
+        <header>
+            <div class="header-left">
+                <h1><i class="fa-solid fa-user-tie"></i> Mock Interviewer</h1>
+                <p>Scenario-based viva & interview prep</p>
+            </div>
+            <div class="header-right">
+                <button id="theme-toggle" class="icon-btn" title="Toggle Light/Dark Mode">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+            </div>
+        </header>
+
+        <div class="controls-panel">
+            <label for="role-select">Select Interview Profession:</label>
+            <select id="role-select">
+                <option value="Software Developer">Software Developer</option>
+                <option value="Doctor">Doctor / Medical Professional</option>
+                <option value="Chartered Accountant">Chartered Accountant (CA)</option>
+                <option value="Company Secretary">Company Secretary (CS)</option>
+                <option value="Mass Communication Graduate">Mass Communication Graduate</option>
+                <option value="Journalism Graduate">Journalism Graduate</option>
+            </select>
+            <button id="start-btn">Start Interview</button>
+        </div>
+
+        <div class="chat-container" id="chat-container">
+            <div class="message system-msg">
+                Welcome! Select a profession above and click "Start Interview" to begin your scenario-based viva.
+            </div>
+        </div>
+
+        <div class="input-container">
+            <textarea id="user-input" placeholder="Think out loud here... (Press Shift+Enter for new line)" disabled></textarea>
+            <button id="send-btn" disabled><i class="fa-solid fa-paper-plane"></i></button>
+        </div>
+    </div>
+
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

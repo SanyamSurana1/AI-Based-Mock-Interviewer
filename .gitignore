@@ -1,0 +1,16 @@
+# Credentials and Secrets
+config.js
+
+# Dependency directories
+node_modules/
+
+# OS Metadata
+.DS_Store
+Thumbs.db
+
+# IDE / Editor Folders
+.vscode/
+.idea/
+
+# Local logs
+*.log
